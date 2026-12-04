@@ -2,7 +2,7 @@
 
 Rename custom Project+ skins to the filenames Dolphin's **Load Custom Textures** expects. Only you see them, so netplay stays in sync.
 
-**Use it here:** https://aiko1r.github.io/P-Rollback-Safe-Cosmetic-Namer-for-BrawlOnline/
+**Use it here:** (https://aiko1r.github.io/PPlus-Client-Side-Skin-Name-for-Rollback/)
 
 *(Beta. Built for Project+ 3.2.1.)*
 
