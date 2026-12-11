@@ -12,6 +12,7 @@ Rename custom Project+ skins to the filenames Dolphin's **Load Custom Textures**
 2. Pick the character and the costume spot on the character select screen, then click **set names**. The spots follow Project+'s own order for each character, which is not always the same as the file numbers.
 3. Download the zip and unzip it into Dolphin's `User\Load\Textures\RSBE01\` folder. On BrawlOnline that's `Brawl Online\netplay\User\Load\Textures\RSBE01\`.
 4. In Dolphin, go to Graphics > Advanced, turn on **Load Custom Textures**, and restart the game.
+5. If you are using Emissary Recomp the path for texture replacement `\AppData\Roaming\Brawl Online\netplay\emissary-recomp\UserData\texture_replacements` no RSBE01 folder is needed for Emissary.
 
 Portraits and stock icons are not stored in a `.pac`, so upload those as separate PNGs. The tool recognizes them and names them for the spot you picked.
 
